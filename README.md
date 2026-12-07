@@ -4,7 +4,7 @@ An arcade-style browser maze game powered by **Python (Flask)** and classical AI
 
 ### AI & Game Mechanics
 * **Uninformed Search Validation (IDDFS):** Uses Iterative Deepening Depth-First Search (`is_maze_solvable_iddfs`) to validate every procedurally generated grid, guaranteeing a solvable shortest path within a bounded depth limit ($O(bd)$ space complexity).
-* **Informed Heuristic Search (A\*):** Implements A* pathfinding (`is_maze_solvable_astar`) with a Manhattan distance heuristic ($f(n) = g(n) + h(n)$) and a priority queue (`heapq`) for heuristic solvability benchmarking.
+* **Informed Heuristic Search (A\*):** Implements A* pathfinding (`is_maze_solvable_astar`) with a Manhattan distance heuristic (f(n) = g(n) + h(n)) and a priority queue (`heapq`) for heuristic solvability benchmarking.
 * **Dynamic Board Mutation:** Regenerates maze walls asynchronously via `/shift` POST requests across three difficulty tiers (**Easy**, **Medium**, **Hard**) with animated countdown timers and collision-safe player repositioning.
 
 ### Tech Stack
